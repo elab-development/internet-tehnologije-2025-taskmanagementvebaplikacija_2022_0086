@@ -434,3 +434,4 @@ Nakon pokretanja seed.js, dostupni su sledeci test nalozi:
 ## Licenca
 
 MIT License
+
