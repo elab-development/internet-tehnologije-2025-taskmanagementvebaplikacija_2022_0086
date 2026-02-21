@@ -36,3 +36,5 @@ export class ButtonComponent {
     return `${base} ${width} ${variants[this.variant()]}`;
   });
 }
+
+// Added variants
